@@ -7,7 +7,6 @@ The platform is designed to present a comprehensive view of academic achievement
 ## 🚀 Technologies Used
 * **Frontend Framework:** React.js
 * **Styling & UI:** Clean, responsive CSS with a focus on academic professionalism.
-* **Animations:** GSAP (GreenSock Animation Platform) for subtle, polished page transitions.
 
 ## 🎓 Core Sections Included
 * **About/Biography:** Brief overview of academic journey, research philosophy, and core focus areas.
