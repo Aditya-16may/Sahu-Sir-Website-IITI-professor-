@@ -12,9 +12,11 @@ const studentGroups = [
 ];
 
 function getRecordYear(record) {
-  if (/continuing|till date|present/i.test(record)) return 9999;
-  const years = (String(record).match(/(?:19|20)\d{2}/g) || []).map(Number);
-  return years.length ? Math.max(...years) : -1;
+  // Match whole words so "presentation" is never mistaken for "present".
+  if (/\b(present|continuing|till date|ongoing)\b/i.test(String(record))) return 9999;
+  // The final year in a citation is the publication year; earlier numbers may be page ranges or issue data.
+  const years = [...String(record).matchAll(/\b(?:19|20)\d{2}\b/g)].map((match) => Number(match[0]));
+  return years.length ? years[years.length - 1] : -1;
 }
 
 function DetailDialog({ title, subtitle, items, open, onClose }) {
