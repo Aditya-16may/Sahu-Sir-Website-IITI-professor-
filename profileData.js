@@ -86,7 +86,8 @@ export const profileData = {
     "Numerical investigation of flow and heat transfer characteristics of three dimensional impinging jet/jets on an isothermal hot surface, (SERB NPDFship of Dr. P. M. Prabhu; My role: Mentor) SERB, Department of Science and Technology, India (Status: Completed)"
   ],
   "patents": [
-    "Avadhesh Kumar Sharma, Mayank Modak, Akash Kumar Jain, Santosh K. Sahu, Design and development of stationary/moving surfaces for impingement jet cooling (Indian patent application No: 201721017344, Published on: July 07, 2017)"
+    "Avadhesh Kumar Sharma, Mayank Modak, Akash Kumar Jain, Santosh K. Sahu, Design and development of stationary/moving surfaces for impingement jet cooling (Indian patent application No: 201721017344, Published on: July 07, 2017)",
+    "A heat Sink, Application No. 20262112497, Date: October 19, 2026"
   ],
   "activities": [
     "Editorial Board Member, ISRN Mechanical Engineering, Hindawai Publication, USA (2014-2019)",
@@ -144,6 +145,16 @@ export const profileData = {
       "Arpit sahu, Govind Agrawal, Heat transfer characteristics of impinging jet on curved and protruded surfaces, 2022",
       "Aastha Luthra, Thermal performance of fin finned heat sinks by using Nano enhanced phase change material, 2022",
       "Harshit Zinwal & Gaurav Nagar, Phase Change composite based cross finned heat sinks for thermal management of electronic devices, 2022"
+    ]
+
+    "Past students": [
+      "Avadhesh Kumar Sharma, 2020 (Thesis Title: Thermal and rewetting behavior of hot stationary and moving surfaces), Current Position: Assistant Professor, National Institute of Technology Puducherry, Puducherry, India.",
+      "Pradeep Kumar Singh, 2024, (Thesis Title: Thermal Characteristics of Flat Plate Integrated With Metal Foam by Impinging Jet), Current Position: Professor, Indian Naval Academy, Ezhimala, Kerala."
+    ],
+    "BTech Projects (2026)": [
+      "Mayank Kumar and Anubhav Kumar, Heat transfer characteristics of sweeping synthetic jets, 2026",
+      "Tushar Saxsena, Machine learning-based estimation of thermophysical properties of phase change composites, 2026",
+      "Sri Varsha Dodda, Building Simulation-Based Thermo-Cardiovascular Assessment of Electric Fan Thresholds, 2026 (With Dr. Ankush K. Jaiswal, Assistant Professor IIT Hyderabad)"
     ]
   },
   "publications": {
@@ -325,6 +336,10 @@ export const profileData = {
       "Sahu S. K., Das P. K., Bhattacharyya S., Rewetting analysis of hot surfaces by the Heat Balance Integral Method, Proceedings of the 3rd BSME-ASME International Conference on Thermal Engineering (BSME-ASME), Dhaka, Bangladesh, December 2006.",
       "Sahu S. K., Das P. K., Bhattacharyya S., Rewetting analysis of a thin vertical tube by the Heat Balance Integral Method, Proceedings of the International Conference on Computational Fluid Dynamics, Acoustics, Heat Transfer and Electromagnetics, Andhra University, Visakhapatnam, India, July 2006.",
       "Sahu S. K., Das P. K., Bhattacharyya S., Experimental Study to Investigate Quenching of a Vertical Thin Tube, Proceedings of the 18th National & 7th ISHMT-ASME Heat and Mass Transfer Conference (ISHMT-ASME), IIT Guwahati, India, January 2006."
+      "Mayank Tripathi, Pawan Sharma, H C Chourasia, S K Sahu, Response surface Optimisation using Experimental analysis on heat transport and fluid flow of a synthetic jet impinging on a triangular protruded surface, Proceedings of the 13th International and 53rd National Conference on Fluid Mechanics and Fluid Power (FMFP 2026), NIT Rourkela, 2026",
+      "H C Chourasia, Vivek Saxena, Mayank Tripathi, S K Sahu, Performance Enhancement of n-Eicosane using MWCNT for Thermal Management of Li-ion Batteries, Proceedings of the 13th International and 53rd National Conference on Fluid Mechanics and Fluid Power (FMFP 2026), NIT Rourkela, 2026",
+      "G Sai Goutham, H C Chourasia, Vinayak Barewar, S K Sahu, Review on Abuse Conditions and Gas Sensing Technologies in Lithium-Ion Batteries, Proceedings of the 13th International and 53rd National Conference on Fluid Mechanics and Fluid Power (FMFP 2026), NIT Rourkela, 2026",
+      "Mayank Tripathi, Pawan Sharma, H C Chourasia, S K Sahu, Numerical analysis on heat transport and fluid flow of a synthetic jet impinging on a triangular protruded surface, Proceedings of the 13th International and 53rd National Conference on Fluid Mechanics and Fluid Power (FMFP 2026), NIT Rourkela, 2026",
     ],
     "National Conferences": [
       "Chandel S. S., Verma A., Paulraj M. P., Sahu S. K., Nusselt number and friction factor characteristics of circular wavy transverse rib artificially roughened solar air heater, Proceedings of National Conference on Recent Advances in Fuel Cells and Solar Energy (N-CRFS), May 11-12, 2019, NIT Puducherry, Puducherry, India.",
