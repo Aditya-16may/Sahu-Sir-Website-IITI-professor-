@@ -167,13 +167,13 @@ export const profileData = {
       "Jay Kumar Joshi, 2024, (Thesis Title: Heat Transfer Characteristics of Curved Surfaces by Jet Impingement), Current Position: Engineer in fluid dynamics engineering, Vertiv, Pune.",
       "Nitin Luhadiya, 2024, (Thesis Title: Unraveling the Potential of Graphene for Hydrogen Storage: Insights from Molecular Dynamics Simulations).",
       "Pawan Sharma, 2024, (Thesis Title: Flow and Thermal Characteristics of Synthetic Jets for Electronics Cooling), Current Position: Assistant Professor, SRM University, Delhi.",
-      "Pradeep Kumar Singh, 2024, (Thesis Title: Thermal Characteristics of Flat Plate Integrated With Metal Foam by Impinging Jet), Current Position: Associate Professor, Indian Naval Academy, Ezhimala, Kerala.",
+      "Pradeep Kumar Singh, 2024, (Thesis Title: Thermal Characteristics of Flat Plate Integrated With Metal Foam by Impinging Jet), Current Position: Professor, Indian Naval Academy, Ezhimala, Kerala.",
       "Pushpanjay Kumar Singh, 2022, (Thesis Title: Heat Transfer Characteristics of Hot Surface by Synthetic Jet Impingement), Current Position: Assistant Professor, SVKM’s Narsee Monjee Institute of Management Studies (Deemed-to-be University), Indore, India.",
       "Anuj Kumar, 2021, (Thesis Title: Phase Change Material Based Heat Sink for Thermal Management of Electronic Devices), Current Position: Assistant Professor, Department of Mechanical Engineering, Indian Institute of Information Technology, Design and Manufacturing (IIITDM), Kurnool, India.",
       "Rohit Kothari, 2021, (Thesis Title: Phase Change Materials for Thermal Management and Thermal Energy Storage Applications), Current Position: Senior Engineer, Eaton India Innovation Centre, Pune.",
       "Vishal Nirgude, 2020 (Thesis Title: Pool Boiling Heat Transfer Characteristics of Structured Surfaces), Current position: Assistant Professor, Ahmedabad University, Gujarat.",
       "Saurabh Yadav, 2020 (Thesis Title: Heat transfer and fluid flow characteristics of double pipe heat exchanger with passive techniques), Current position: Assistant Professor, Vellore Institute of Technology, Chennai, India.",
-      "Avadhesh Kumar Sharma, 2020 (Thesis Title: Thermal and rewetting behavior of hot stationary and moving surfaces), Current Position: Associate Professor, Vellore Institute of Technology, Chennai, India.",
+      "Avadhesh Kumar Sharma, 2020 (Thesis Title: Thermal and rewetting behavior of hot stationary and moving surfaces), Current Position: Assistant Professor, National Institute of Technology Puducherry, Puducherry, India.",
       "Mayank Modak, 2018, (Thesis Title: Heat Transfer behavior of hot surface by impinging jet), Current position: Lead Engineer, Eaton India Innovation Centre, Pune.",
       "Hari Mohan, 2016, (Thesis Title: Heat transfer characteristics of gaseous flows through micro channels).",
       "Sandesh Kumar Chougule, 2015, (Thesis Title: Enhancement in heat transfer with nanofluids).",
@@ -189,6 +189,9 @@ export const profileData = {
     ],
     "BTech Projects (Completed)": [
       "Atulya Kumar and Anshul Singh Jaiswal, Thermal management of Li-ion Batteries using Phase Change Materials, 2025",
+      "Mayank Kumar and Anubhav Kumar, Heat transfer characteristics of sweeping synthetic jets, 2026",
+      "Tushar Saxsena, Machine learning-based estimation of thermophysical properties of phase change composites, 2026",
+      "Sri Varsha Dodda, Building Simulation-Based Thermo-Cardiovascular Assessment of Electric Fan Thresholds, 2026 (With Dr. Ankush K. Jaiswal, Assistant Professor IIT Hyderabad)",
       "Prasanna Mangaldas Kante and Sandeep Singhania, Design of synthetic jets for cooling applications, 2024",
       "Sumit Jangir and Anurag Srivastava, Design and development of twin fluidic oscillator for cooling applications, 2024",
       "Amarnath K and Lakshya Vedik, Design and Development of Fluidic Oscillator for cooling applications, 2023",
@@ -215,15 +218,6 @@ export const profileData = {
       "Kapilan Baskar, Samanth Kumar and Saran Sreyes, Augmentation of heat transfer performance in an automobile radiator using nanofluid, 2013"
     ],
 
-    "Past students": [
-      "Avadhesh Kumar Sharma, 2020 (Thesis Title: Thermal and rewetting behavior of hot stationary and moving surfaces), Current Position: Assistant Professor, National Institute of Technology Puducherry, Puducherry, India.",
-      "Pradeep Kumar Singh, 2024, (Thesis Title: Thermal Characteristics of Flat Plate Integrated With Metal Foam by Impinging Jet), Current Position: Professor, Indian Naval Academy, Ezhimala, Kerala."
-    ],
-    "BTech Projects (2026)": [
-      "Mayank Kumar and Anubhav Kumar, Heat transfer characteristics of sweeping synthetic jets, 2026",
-      "Tushar Saxsena, Machine learning-based estimation of thermophysical properties of phase change composites, 2026",
-      "Sri Varsha Dodda, Building Simulation-Based Thermo-Cardiovascular Assessment of Electric Fan Thresholds, 2026 (With Dr. Ankush K. Jaiswal, Assistant Professor IIT Hyderabad)"
-    ]
   },
   "publications": {
     "Book Chapters": [
