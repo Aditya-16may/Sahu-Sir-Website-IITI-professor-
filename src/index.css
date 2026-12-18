@@ -82,23 +82,26 @@ nav button:hover {
   font-weight: 800;
 }
 .hero {
-  min-height: 552px;
   position: relative;
-  display: grid;
+  clip-path: inset(0 6.5% 0 14% round 14px);
+  /* display: grid;
   align-items: end;
-  overflow: hidden;
+  overflow: hidden; */
   color: #fff;
 }
 .hero-image {
-  position: absolute;
-  inset: 0;
+  /* position: absolute; */
+  height: 40vh;
+  width: 100%;
+  /* inset: 0; */
   background: url("/iit_indore.png") center/cover no-repeat;
-  transform: scale(1.02);
-  animation: slowZoom 12s ease-out both;
+  /* transform: scale(1.02);
+  animation: slowZoom 12s ease-out both; */
 }
 .hero-shade {
   position: absolute;
   inset: 0;
+  height: 40vh;
   background:
     linear-gradient(
       90deg,
@@ -107,9 +110,11 @@ nav button:hover {
       rgba(8, 26, 43, 0.19)
     ),
     linear-gradient(0deg, rgba(8, 26, 43, 0.5), transparent 55%);
+  pointer-events: none;
 }
 .hero-content {
   position: relative;
+  top: auto;
   max-width: 800px;
   padding: 88px max(5vw, 32px) 76px;
   animation: up 0.75s 0.08s both;
@@ -230,13 +235,133 @@ h1 {
 }
 .content-section {
   max-width: 1190px;
-  padding: 108px 32px;
+  padding: 80px 32px;
   margin: auto;
 }
-.intro-grid {
+/* .intro-grid {
   display: grid;
   grid-template-columns: minmax(250px, 0.8fr) minmax(360px, 1.2fr);
   gap: 90px;
+} */
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  grid-template-areas:
+    "profile biography"
+    "continuation continuation";
+  gap: 24px clamp(32px, 6vw, 80px);
+  align-items: start;
+}
+.about-heading {
+  grid-area: profile;
+  position: relative;
+}
+
+.about-heading h2 {
+  max-width: 430px;
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  line-height: 1.25;
+  margin-bottom: 45px;
+}
+
+.professor-details {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+
+  max-width: 560px;
+
+  padding: 28px 30px;
+
+  margin-top: 48px;
+
+  border: 1px solid var(--line);
+  border-radius: 16px;
+
+  background: rgba(255, 255, 255, 0.45);
+
+  box-shadow: 0 8px 24px rgba(24, 42, 58, 0.06);
+}
+
+.about-photo {
+  width: 125px;
+  height: 125px;
+
+  flex-shrink: 0;
+
+  object-fit: cover;
+  border-radius: 50%;
+
+  border: 4px solid #fff;
+
+  box-shadow:
+    0 5px 18px rgba(24, 42, 58, 0.16),
+    0 0 0 1px var(--line);
+}
+
+.professor-details .eyebrow {
+  margin-bottom: 7px;
+}
+
+.professor-details h3 {
+  margin: 0 0 8px;
+
+  color: var(--navy);
+
+  font-family: var(--serif);
+  font-size: 1.55rem;
+  line-height: 1.25;
+}
+
+.prof-role {
+  margin: 0 0 17px;
+
+  color: var(--muted);
+
+  font-size: 0.84rem;
+  line-height: 1.6;
+}
+
+.about-contact {
+  display: inline-block;
+
+  color: var(--blue);
+  text-decoration: none;
+
+  font-size: 0.72rem;
+  font-weight: 700;
+
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+
+  border-bottom: 1px solid var(--blue);
+
+  padding-bottom: 3px;
+
+  transition: 0.2s ease;
+}
+
+.about-contact:hover {
+  color: var(--navy);
+  border-color: var(--navy);
+}
+.about-details {
+  grid-area: biography;
+  max-width: 700px;
+}
+
+.about-continuation {
+  grid-area: continuation;
+}
+
+.about-continuation p {
+  margin-top: 0;
+}
+
+.intro-copy p {
+  color: #44535e;
+  margin-bottom: 18px;
+  line-height: 1.8;
 }
 h2 {
   font-size: clamp(1.8rem, 3vw, 2.65rem);
@@ -246,12 +371,6 @@ h2 {
 .intro-copy p {
   color: #44535e;
   margin-bottom: 18px;
-}
-.intro-copy p:nth-of-type(2) {
-  display: -webkit-box;
-  -webkit-line-clamp: 4;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
 }
 .text-link {
   background: none;
@@ -284,7 +403,34 @@ h2 {
   font-size: 0.95rem;
   line-height: 1.7;
 }
-.research-grid {
+.research-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-left:auto;
+  margin-top: 35px;
+  max-width: 800px;
+}
+
+.research-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  padding: 16px 0;
+
+  border-bottom: 1px solid var(--line);
+
+  font-family: var(--serif);
+  font-size: 1.05rem;
+}
+
+.research-dot {
+  color: var(--blue);
+  font-family: var(--sans);
+  font-size: 1.1rem;
+}
+/* .research-grid {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
 }
@@ -315,7 +461,7 @@ h2 {
   font: 700 1rem var(--serif);
   line-height: 1.45;
   margin: 34px 0 0;
-}
+} */
 .compact-section {
   background: var(--sand);
   max-width: none;
@@ -351,6 +497,75 @@ h2 {
 }
 .two-column-records p:not(:first-of-type) {
   display: none;
+}
+ .courses-section {
+  max-width: none;
+  width: 100%;
+  background: var(--sand);
+  margin: 0 auto;
+  padding: 100px 32px;
+}
+
+.course-group + .course-group {
+  margin-top: 64px;
+}
+
+.courses-heading {
+  max-width: 1126px;
+  text-align: center;
+  margin: 0 auto 48px;
+}
+
+.courses-heading .eyebrow {
+  margin-bottom: 10px;
+}
+
+.courses-heading h2 {
+  margin: 0;
+  color: var(--navy);
+}
+
+/* Two equal columns */
+.courses-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 70px;
+  row-gap: 0;
+
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Individual course */
+.course-item {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+
+  padding: 17px 0;
+
+  border-bottom: 1px solid var(--line);
+
+  color: var(--ink);
+
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.course-bullet {
+  color: var(--blue);
+  font-size: 1.15rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+@media (max-width: 700px) {
+  .courses-section {
+    padding: 70px 24px;
+  }
+
+  .courses-list {
+    grid-template-columns: 1fr;
+  }
 }
 .feature-section {
   background: var(--navy);
@@ -609,7 +824,14 @@ body.dialog-open {
     display: none;
   }
   .hero {
-    min-height: 500px;
+    clip-path: inset(0 round 14px);
+  }
+  .about-grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "profile" "biography" "continuation";
+  }
+  .about-details {
+    max-width: none;
   }
   .hero-content {
     padding: 70px 24px 60px;
@@ -679,6 +901,15 @@ body.dialog-open {
     padding: 23px 19px;
     height: 90vh;
     max-height: 90vh;
+  }
+}
+
+@media (max-width: 520px) {
+  .professor-details {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    margin-top: 24px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -830,4 +1061,28 @@ h3 {
 
 .research-card {
   border-radius: 0%;
+}
+/* Keep every section accessible as the primary navigation grows. */
+.site-header {
+  gap: 20px;
+}
+.wordmark {
+  flex-shrink: 0;
+}
+nav {
+  min-width: 0;
+  overflow-x: auto;
+}
+nav button {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+@media (max-width: 800px) {
+  nav button:not(:last-child) {
+    display: block;
+  }
+  nav button {
+    font-size: 0.78rem;
+    padding: 10px;
+  }
 }

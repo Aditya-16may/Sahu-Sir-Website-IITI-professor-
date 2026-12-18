@@ -1,16 +1,11 @@
 import { useEffect, useMemo, useState } from "react";
 import { profileData } from "../profileData";
+import profilePhoto from "./assets/profile-photo.jpg";
 
-const publicationGroups = [
-  ["International Journals", "Journal articles"],
-  ["International Conferences", "International conferences"],
-  ["National Conferences", "National conferences"],
-  ["Book Chapters", "Book chapters"],
-];
 const studentGroups = [
   ["PhD - Ongoing", "Ph.D. scholars", "Ongoing"],
   ["PhD (submitted/completed)", "Ph.D. alumni", "Completed"],
-  ["MS - Ongoing", "M.Tech / MS scholars", "Ongoing"],
+  ["MS - Ongoing", "M.Tech / MS / B.Tech scholars", "Ongoing"],
   ["MS-Research/MTech(Completed)", "M.Tech / MS alumni", "Completed"],
   ["BTech Projects (Completed)", "B.Tech projects", "Completed"],
   ["Post Doctoral (completed)", "Postdoctoral fellows", "Completed"],
@@ -99,14 +94,6 @@ export default function App() {
     ...(profileData.publications["International Conferences"] || []),
     ...(profileData.publications["National Conferences"] || []),
   ];
-  const publicationTotal = publicationGroups.reduce(
-    (sum, [key]) => sum + (profileData.publications[key]?.length || 0),
-    0,
-  );
-  const studentsTotal = studentGroups.reduce(
-    (sum, [key]) => sum + (profileData.students[key]?.length || 0),
-    0,
-  );
   const dialogData = useMemo(
     () =>
       dialog && {
@@ -127,18 +114,24 @@ export default function App() {
           <img src="/IITI_Logo.svg" className="logo" alt="IIT Indore" />
           <span>· IIT Indore</span>
         </a>
-        <nav aria-label="Primary navigation">
-          <button onClick={() => scrollTo("research")}>Research</button>
-          <button onClick={() => scrollTo("publications")}>Publications</button>
-          <button onClick={() => scrollTo("students")}>Students</button>
-          <button onClick={() => scrollTo("contact")}>Contact</button>
-        </nav>
+<nav aria-label="Primary navigation">
+  <button onClick={() => scrollTo("about")}>About</button>
+  <button onClick={() => scrollTo("research")}>Research</button>
+  <button onClick={() => scrollTo("experience")}>Experience</button>
+  <button onClick={() => scrollTo("publications")}>Publication</button>
+  <button onClick={() => scrollTo("students")}>Students</button>
+  <button onClick={() => scrollTo("courses")}>Courses</button>
+  <button onClick={() => scrollTo("projects")}>Projects</button>
+  <button onClick={() => scrollTo("awards")}>Fellowships and Awards</button>
+  <button onClick={() => scrollTo("contact")}>Contact</button>
+</nav>
+
       </header>
       <main id="top">
         <section className="hero">
           <div className="hero-image" aria-hidden="true" />
           <div className="hero-shade" />
-          <div className="hero-content">
+          {/* <div className="hero-content">
             <p className="eyebrow hero-eyebrow">
               Indian Institute of Technology Indore
             </p>
@@ -151,16 +144,16 @@ export default function App() {
               high-performance engineering applications.
             </p>
             <div className="hero-actions">
-              <a href="mailto:sksahu@iiti.ac.in">Contact Professor Sahu</a>
+              
               <button onClick={() => scrollTo("research")}>
                 Explore research
               </button>
             </div>
-          </div>
+          </div> */}
         </section>
-        <section className="profile-band">
+        {/* <section className="profile-band">
           <img
-            src="/photo.jpg"
+            src={profilePhoto}
             alt="Prof. Santosh K. Sahu"
             className="profile-photo"
           />
@@ -185,11 +178,10 @@ export default function App() {
               <dd>{profileData.patents.length}</dd>
             </div>
           </dl>
-        </section>
-        <section className="content-section intro-grid" id="research">
+        </section> */}
+        {/* <section className="content-section intro-grid" id="research">
           <div className="reveal">
             <p className="eyebrow">About</p>
-            <h2>Research shaped by heat, flow and energy.</h2>
           </div>
           <div className="intro-copy reveal">
             <p>{profileData.intro.bio[0]}</p>
@@ -201,32 +193,91 @@ export default function App() {
               Read full biography
             </button>
           </div>
+        </section> */}
+        <section className="content-section about-grid" id="about">
+
+          {/* LEFT — About + Professor details */}
+          <div className="about-heading reveal">
+
+            <p className="eyebrow">About</p>
+
+            {/* Professor details BELOW the heading */}
+            <div className="professor-details">
+
+              <img
+                src={profilePhoto}
+                alt="Prof. Santosh K. Sahu"
+                className="about-photo"
+              />
+
+              <div>
+                <p className="eyebrow">Professor</p>
+
+                <h3>Prof. Santosh K. Sahu</h3>
+
+                <p className="prof-role">
+                  Department of Mechanical Engineering
+                  <br />
+                  Indian Institute of Technology Indore
+                </p>
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <div className="about-details intro-copy reveal">
+            <p>{profileData.intro.bio[0]}</p>
+          </div>
+
+          <div className="about-continuation intro-copy reveal">
+            {profileData.intro.bio.slice(1).map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+            <button
+              className="text-link"
+              onClick={() => open("Biography", profileData.intro.bio)}
+            >
+              Read full biography
+            </button>
+          </div>
+
         </section>
-        <section className="content-section research-section">
+        <section className="content-section research-section" id="research">
           <div className="section-heading reveal">
             <div>
-              <p className="eyebrow">Research</p>
-              <h2>Areas of inquiry</h2>
+              {/* <p className="eyebrow">Research</p> */}
+              {/* <h2>Areas of inquiry</h2> */}
+              <h2>Research Areas</h2>
             </div>
-            <p>
+            {/* <p>
               Experimental and numerical thermal-hydraulics research addressing
               demanding cooling and energy challenges.
-            </p>
+            </p> */}
           </div>
-          <div className="research-grid">
+          {/* <div className="research-grid">
             {profileData.research_interests.map((area, index) => (
               <article className="research-card reveal" key={area}>
                 <span>0{index + 1}</span>
                 <h3>{area}</h3>
               </article>
             ))}
+          </div> */}
+          <div className="research-list">
+            {profileData.research_interests.map((area) => (
+              <div className="research-item" key={area}>
+                <span className="research-dot">•</span>
+                <span>{area}</span>
+              </div>
+            ))}
           </div>
         </section>
-        <section className="content-section compact-section">
+        <section className="content-section compact-section" id="experience">
           <div className="section-heading reveal">
             <div>
-              <p className="eyebrow">Academic journey</p>
-              <h2>Experience & education</h2>
+              {/* <p className="eyebrow">Academic journey</p> */}
+              <h2>Experience</h2>
             </div>
           </div>
           <div className="two-column-records">
@@ -245,7 +296,7 @@ export default function App() {
               </button>
             </article>
             <article className="reveal">
-              <h3>Qualifications</h3>
+              <h3>Education</h3>
               {profileData.education.map((item) => (
                 <p key={item}>{item}</p>
               ))}
@@ -254,12 +305,8 @@ export default function App() {
         </section>
         <section className="content-section feature-section" id="publications">
           <div className="feature-heading reveal">
-            <p className="eyebrow">Scholarly work</p>
-            <h2>Publications & innovation</h2>
-            <p>
-              {publicationTotal} listed publications, alongside technology
-              translation and intellectual-property activity.
-            </p>
+            {/* <p className="eyebrow">Scholarly work</p> */}
+            <h2>Publication</h2>
           </div>
           <div className="record-grid">
             <RecordButton
@@ -291,7 +338,7 @@ export default function App() {
             <RecordButton
               label="Patents"
               count={profileData.patents.length}
-              description="Granted, filed and transferred work"
+              description="Granted, filed and technology transferred"
               onClick={() => open("Patents", profileData.patents)}
             />
           </div>
@@ -299,13 +346,9 @@ export default function App() {
         <section className="content-section" id="students">
           <div className="section-heading reveal">
             <div>
-              <p className="eyebrow">Mentorship</p>
-              <h2>Research group</h2>
+              {/* <p className="eyebrow">Mentorship</p>  */}
+              <h2>Research</h2>
             </div>
-            <p>
-              {studentsTotal} researchers and project students listed across
-              doctoral, postgraduate, undergraduate and postdoctoral work.
-            </p>
           </div>
           <div className="student-grid">
             {studentGroups.map(([key, label, status]) => (
@@ -323,7 +366,29 @@ export default function App() {
             ))}
           </div>
         </section>
-        <section className="content-section compact-section">
+        <section className="content-section courses-section" id="courses">
+
+          {[
+            ["Courses", profileData.courses],
+            ["Short-Term Courses", profileData.shortTermCourses],
+          ].map(([title, courses]) => (
+            <div className="course-group" key={title}>
+              <div className="section-heading courses-heading reveal">
+                <h2>{title}</h2>
+              </div>
+              <div className="courses-list reveal">
+                {courses.map((course) => (
+                  <div className="course-item" key={course}>
+                    <span className="course-bullet">•</span>
+                    <span>{course}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          ))}
+
+        </section>
+        {/* <section className="content-section compact-section">
           <div className="section-heading reveal">
             <div>
               <p className="eyebrow">Teaching</p>
@@ -348,15 +413,10 @@ export default function App() {
               ))}
             </article>
           </div>
-        </section>
-        <section className="content-section feature-section">
+        </section> */}
+        <section className="content-section feature-section" id="projects">
           <div className="feature-heading reveal">
-            <p className="eyebrow">Recognition & engagement</p>
-            <h2>Projects, honors & service</h2>
-            <p>
-              A concise overview of funded work and academic contributions.
-              Select a record for its complete listing.
-            </p>
+            <h2>Projects</h2>
           </div>
           <div className="record-grid">
             <RecordButton
@@ -368,20 +428,6 @@ export default function App() {
               }
             />
             <RecordButton
-              label="Honors & awards"
-              count={
-                profileData.awards.filter((item) => !item.startsWith("-"))
-                  .length
-              }
-              description="Awards, fellowships and recognitions"
-              onClick={() =>
-                open(
-                  "Honors & awards",
-                  profileData.awards.filter((item) => !item.startsWith("-")),
-                )
-              }
-            />
-            <RecordButton
               label="Professional activities"
               count={profileData.activities.length}
               description="Leadership, committees and memberships"
@@ -389,12 +435,25 @@ export default function App() {
                 open("Professional activities", profileData.activities)
               }
             />
+          </div>
+        </section>
+        <section className="content-section" id="awards">
+          <div className="section-heading reveal">
+            <h2>Fellowships and Awards</h2>
+          </div>
+          <div className="record-grid">
             <RecordButton
-              label="Invited contributions"
-              count={profileData.invited_articles.length}
-              description="Invited articles and research engagement"
+              label="Fellowships and Awards"
+              count={
+                profileData.awards.filter((item) => !item.startsWith("-"))
+                  .length
+              }
+              description="Awards, fellowships and recognitions"
               onClick={() =>
-                open("Invited contributions", profileData.invited_articles)
+                open(
+                  "Fellowships and Awards",
+                  profileData.awards.filter((item) => !item.startsWith("-")),
+                )
               }
             />
           </div>

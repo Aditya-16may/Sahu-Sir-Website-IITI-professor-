@@ -7,7 +7,8 @@ export const profileData = {
     "address": "Khandwa Road, Simrol, Indore, Madhya Pradesh, India, 453552",
     "email": "sksahu@iiti.ac.in",
     "bio": [
-      "Dr. Sahu is a Professor of the Department of Mechanical Engineering at Indian Institute of Technology (IIT) Indore. He received his PhD from Indian Institute of Technology Kharagpur (2009) and joined IIT Indore in 2009 as an Assistant Professor; since then, he has been serving at IIT Indore, currently as a Professor. Prior to this, he served as an Assistant Professor in the Department of Mechanical Engineering at National Institute of Technology (NIT) Rourkela. At IIT Indore, he served as the Head of the Department of Mechanical Engineering (2020-2023), Coordinator GIAN (2020-2022), Chairman JEE-Advanced (2013-2015). He has been a visiting scholar at the Purdue University, USA (2011), visiting researcher at the Purdue University, USA (2019) and visiting researcher at the University of Alberta, Canada (2024). He received the prestigious IUSSTF Research Fellowship by Indo-US Science and Technology Forum, New Delhi for Engineering Sciences in 2011 and best technology award in 2024 by IIT Indore. Currently, he is a life member of Indian Society for Heat and Mass Transfer (ISHMT) and National Fellow of Institute of Engineers India (FIE).",
+      "Dr. Sahu is a Professor of the Department of Mechanical Engineering at Indian Institute of Technology (IIT) Indore. He received his PhD from Indian Institute of Technology Kharagpur (2009) and joined IIT Indore in 2009 as an Assistant Professor; since then, he has been serving at IIT Indore, currently as a Professor. Prior to this, he served as an Assistant Professor in the Department of Mechanical Engineering at National Institute of Technology (NIT) Rourkela. At IIT Indore, he served as the Head of the Department of Mechanical Engineering (2020-2023), Coordinator GIAN (2020-2022), Chairman JEE-Advanced (2013-2015).",
+      "He has been a visiting scholar at the Purdue University, USA (2011), visiting researcher at the Purdue University, USA (2019) and visiting researcher at the University of Alberta, Canada (2024). He received the prestigious IUSSTF Research Fellowship by Indo-US Science and Technology Forum, New Delhi for Engineering Sciences in 2011 and best technology award in 2024 by IIT Indore. Currently, he is a life member of Indian Society for Heat and Mass Transfer (ISHMT) and National Fellow of Institute of Engineers India (FIE).",
       "Dr. Sahu’s research group is actively engaged in the development of cutting-edge research to cater to the cooling needs of next generation of high-performance thermal systems. His research group works on various areas including rewetting of hot surfaces, quenching of hot stationary and moving surfaces, heat transfer enhancement with nanofluids, heat transfer behavior of gaseous flows in micro devices, pool boiling heat transfer, impinging jets, synthetic jets, heat exchanging equipment, phase change composites, phase change materials, thermal management of electronic devices and electric vehicle battery modules. Based on his research work, Dr. Sahu has authored 225+ articles including 100+ international journals, 17 book chapters, 05 patents and licensed one technology to Industry; the work has been conducted by 17+ PhD and 5+PG students along with two Postdoctoral Fellows."
     ],
     "recentEvents": [
@@ -82,8 +83,11 @@ export const profileData = {
     "ME-350: Heat Transfer (at NIT Rourkela)",
     "ME-451: Power Plant Engineering (at NIT Rourkela)",
     "ME654: Advanced Thermodynamics (at NIT Rourkela)",
-    "ME-353: IC Engine and Automobile Engineering (at NIT Rourkela)",
-    "Short term course: Measurement Techniques in Thermal Engineering: Recent Advances, IIT Indore, May 30-31, 2014"
+    "ME-353: IC Engine and Automobile Engineering (at NIT Rourkela)"
+  ],
+  "shortTermCourses": [
+    "Measurement Techniques in Thermal Engineering: Recent Advances, IIT Indore, May 30-31, 2014",
+    "Fuel Cell Technology and its Engineering Aspects"
   ],
   "internship": [
     "We have vacancies for motivated PG/UG candidates to join the Fluid Mechanics and Machinery Lab at IIT Indore for working on long-term research projects (Minimum internship period is 3 months)."
@@ -98,7 +102,7 @@ export const profileData = {
     "Development of novel shape stabilized and flame redundant phase change composite for thermal management of battery modules, Simple Energy Private Limited, Bangalore (Role: PI)",
     "Development of novel composite PCM for thermal management of 3X3 battery module, Simple Energy Private Limited, Bangalore (Role: PI, 2023-2024)",
     "Ingredients and methodology to develop shape stable and flame retarding phase change composite for thermal management of battery modules (Technology transfer to Simple Energy Private Limited, Bangalore) (Role: PI, 2025)",
-    "HVAC analysis of CFD analysis of LG air conditioner based on the given test conditions under LG Global CFD Cluster Program, Pusan National University and LG Electronics, South Korea (Role: PI, 2024-2026)",
+    "HVAC analysis of CFD analysis of LG air conditioner based on the given test conditions under LG Global CFD Cluster Program, Pusan National University and LG Electronics, South Korea (Role: PI, 2024–2027)",
     "Numerical investigation of flow and heat transfer characteristics of three-dimensional impinging jet/jets on an isothermal hot surface (Advisee: Dr. P. M. Prabhu), NPDF-SERB-DST, India (2017-2019)",
     "Thermal management of electronic components using innovative phase change material systems proposal awarded with prestigious DST-INSPIRE Fellowship for the doctoral studies, DST, India (Advisee, 2018-2023)",
     "Heat Transfer analysis of melting and solidification of phase change material for concentrated solar power plants, SERB-OVDF, India and Purdue University, USA (Advisee, 2019-2020)",
@@ -107,6 +111,7 @@ export const profileData = {
     "Development of novel thermal management system for electric vehicle battery modules using advanced phase change composites, SERB-OVDF India and University of Alberta, Canada (Advisee, 2024-2025)"
   ],
   "patents": [
+    "A heat Sink, Application No. 202621124975, Date: October 19, 2026",
     "A method and apparatus for transferring heat from stationary/moving surfaces using impingement jet (Application No: 201721017344) [Granted]",
     "A phase change composite and process for preparation thereof (Application No: 202521024071) [Granted] [Co-applicant: Simpleenergy Private Limited, Bengaluru] [Technology Transferred]",
     "A modular reactor chamber for measurement of hydrogen gas adsorption capacity of the nano structures and method thereof (Application No: 202221069960) [Granted]",
@@ -133,12 +138,16 @@ export const profileData = {
   ],
   "students": {
     "PhD - Ongoing": [
-      "Hari Charan Chousia",
-      "Manas Bhatnagar",
-      "Mayank Tripathi"
+      "Hari Charan Chourasia",
+      "Mayank Tripathi",
+      "Vinayak Barewar"
     ],
     "MS - Ongoing": [
-      "Ankit Singh Rajpurohit"
+      "Subhashini Singh, 2026, M.Tech",
+      "Mayank Kumar, 2026, B.Tech",
+      "Anubhav Kumar, 2026, B.Tech",
+      "Tushar Saxena, 2026, B.Tech",
+      "Sri Varsha Dodda, 2026, B.Tech"
     ],
     "Post Doctoral (completed)": [
       "Dr. P. Maheandera Prabu, SERB National Post-Doctoral Fellow (September 2017-September 2019)",
@@ -162,6 +171,7 @@ export const profileData = {
       "Manish Kumar Agrawal, 2014, (Thesis Title: Rewetting of hot surfaces), Current position: Professor, Mahindra University, Hyderabad."
     ],
     "MS-Research/MTech(Completed)": [
+      "Ankit Singh Rajpurohit, 2026, (Thesis Title: Estimation of Heat Generation and Temperature Distribution in Cylindrical Lithium-Ion Cell)",
       "Kartik Gupta, 2025, (Thesis Title: Experimental and Numerical investigation on cooling performance of synthetic jet.)",
       "Pradunmya Pran Dutta, 2023, (Thesis Title: Performance analysis of phase change material-based energy storage system)",
       "Jayant Sutradhar, 2021, (Thesis Title: Thermal performance analysis of phase change material based systems with volumetric expansion and shrinkage)",
