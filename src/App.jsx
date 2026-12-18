@@ -13,7 +13,7 @@ const studentGroups = [
 
 function getRecordYear(record) {
   if (/continuing|till date|present/i.test(record)) return 9999;
-  const years = (String(record).match(/(?:19|20)\\d{2}/g) || []).map(Number);
+  const years = (String(record).match(/(?:19|20)\d{2}/g) || []).map(Number);
   return years.length ? Math.max(...years) : -1;
 }
 
