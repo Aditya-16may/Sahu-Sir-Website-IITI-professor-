@@ -8,8 +8,6 @@ const studentGroups = [
   ["MS - Ongoing", "M.Tech / MS / B.Tech scholars", "Ongoing"],
   ["MS-Research/MTech(Completed)", "M.Tech / MS alumni", "Completed"],
   ["BTech Projects (Completed)", "B.Tech projects", "Completed"],
-  ["Past students", "Past students", "Completed"],
-  ["BTech Projects (2026)", "B.Tech projects (2026)", "Completed"],
   ["Post Doctoral (completed)", "Postdoctoral fellows", "Completed"],
 ];
 
