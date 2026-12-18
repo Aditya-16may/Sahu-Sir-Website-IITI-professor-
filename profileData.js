@@ -36,20 +36,20 @@ export const profileData = {
     "Researcher, Department of Mechanical Engineering, University of Alberta, Canada, (2024)",
     "Associate Professor, Department of Mechanical Engineering, Indian Institute of Technology Indore, India. (June 2016- Feb 2022)",
     "Researcher, School of Nuclear Engineering, Purdue University, USA (2019)",
-    "Visiting Scholar, School of Nuclear Engineering, Purdue University, USA, (2011)",
     "Assistant Professor, Department of Mechanical Engineering, Indian Institute of Technology Indore, India, (Oct 2009-June 2016)",
+    "Visiting Scholar, School of Nuclear Engineering, Purdue University, USA, (2011)",
     "Assistant Professor, National Institute of Technology Rourkela, India, (March 2008-Oct 2009)"
   ],
   "awards": [
+    "Research article selected as the best presentation award, 2nd Int. Conf. on fluid, thermal and energy systems (ICFTES-24), NIT Calicut, India, 2024",
+    "Research article selected as the best presentation award in Asia region, 28th Conf. on Nuclear Engineering Joint with the ASME 2020 Power Conference (ICONE28--POWER2020-6524), USA, 2020.",
     "Research Technology is selected to showcase in IInvenTiv-2026, (Annual R&D fair organized by the Ministry of Education, Government of India), IIT(ISM) Dhanbad, 2026",
     "Best Technology Award, IIT Indore, 2025",
     "Research Technology has been transferred to Industry, 2025",
     "Research Technology is recognized among top forty one technologies, published in coffee table book (Prabhav: From ideas to Impact), IInvenTiv-2025, IIT Madras, 2025",
     "Visiting Researcher, University of Alberta, Canada, 2024",
     "Fellow, Institute of Engineers, India, 2024",
-    "Research article selected as the best presentation award, 2nd Int. Conf. on fluid, thermal and energy systems (ICFTES-24), NIT Calicut, India, 2024",
     "Research article selected as qualified student award winner of the student paper competition for multiple conferences (ICONE30: Japan, 2023; ASME POWER2022: USA, 2022; AFMC: Australia, 2022; ASME ICONE28- POWER2020: USA, 2020; ASME POWER2019: USA, 2019; ICONE26: UK, 2018; ICONE25: China, 2017; ICONE24: USA, 2016)",
-    "Research article selected as the best presentation award in Asia region, 28th Conf. on Nuclear Engineering Joint with the ASME 2020 Power Conference (ICONE28--POWER2020-6524), USA, 2020.",
     "Visiting researcher, Purdue University, USA, 2019",
     "Visiting Scholar, Purdue University, USA, 2011",
     "Indo-US Research fellowship, IUSSTF, New Delhi, 2011",
@@ -65,10 +65,10 @@ export const profileData = {
     "DST-Inspire Fellowship to Dr. Rohit Kotahri to carry out PhD program at IIT Indore 2018"
   ],
   "invited_articles": [
-    "Invitation to contribute an article for Thermal Science, Institute of nuclear Sciences, Vinca, Serbia, 2009",
-    "Invitation to contribute an article on the special issue for Comptes Rendus Mecanique (Elsevier, London), 2012",
+    "Invitation to contribute an article on the special issue for ASME Journal of Heat transfer, 2016",
     "Invitation to contribute an article on the special issue for Heat Transfer Engineering (Taylor and Francis), 2015",
-    "Invitation to contribute an article on the special issue for ASME Journal of Heat transfer, 2016"
+    "Invitation to contribute an article on the special issue for Comptes Rendus Mecanique (Elsevier, London), 2012",
+    "Invitation to contribute an article for Thermal Science, Institute of nuclear Sciences, Vinca, Serbia, 2009"
   ],
   "courses": [
     "ME110: Basic Thermal Engineering",
@@ -89,46 +89,46 @@ export const profileData = {
     "We have vacancies for motivated PG/UG candidates to join the Fluid Mechanics and Machinery Lab at IIT Indore for working on long-term research projects (Minimum internship period is 3 months)."
   ],
   "projects": [
-    "Choked flow of initially sub-cooled water through steam generator tubes, IUSSTF, New Delhi, India (Role: PI, 2011-2012)",
-    "Quenching of hot Stationery/Moving hot surface, Council of Scientific Research Investigation, CSIR, India (Role: PI, 2014-2017)",
-    "Development of light weight heat sink integrated with phase change material (PCM) for cooling applications, DST, India (Role: PI, 2018-2021)",
-    "Research and education partnership for development of innovative flow-boiling and thermal-systems-enabling critically needed science and technology developments for waste heat removal and recovery with emphasis on datacenters and power-plants, VAJRA Faculty Scheme, SERB, India (Role: Collaborator, 2018-2019)",
-    "A novel thermal management system for electric vehicle batteries using phase change composite, CSIR, India (Role: PI, 2020-2023)",
-    "Unraveling the potential of graphene quantum dots for hydrogen storage in fuel cells, DST, India (Role: Co-PI, 2019-2022)",
-    "Development of novel shape stabilized and flame redundant phase change composite for thermal management of battery modules, Simple Energy Private Limited, Bangalore (Role: PI)",
-    "Development of novel composite PCM for thermal management of 3X3 battery module, Simple Energy Private Limited, Bangalore (Role: PI, 2023-2024)",
-    "Ingredients and methodology to develop shape stable and flame retarding phase change composite for thermal management of battery modules (Technology transfer to Simple Energy Private Limited, Bangalore) (Role: PI, 2025)",
     "HVAC analysis of CFD analysis of LG air conditioner based on the given test conditions under LG Global CFD Cluster Program, Pusan National University and LG Electronics, South Korea (Role: PI, 2024–2027)",
-    "Numerical investigation of flow and heat transfer characteristics of three-dimensional impinging jet/jets on an isothermal hot surface (Advisee: Dr. P. M. Prabhu), NPDF-SERB-DST, India (2017-2019)",
-    "Thermal management of electronic components using innovative phase change material systems proposal awarded with prestigious DST-INSPIRE Fellowship for the doctoral studies, DST, India (Advisee, 2018-2023)",
-    "Heat Transfer analysis of melting and solidification of phase change material for concentrated solar power plants, SERB-OVDF, India and Purdue University, USA (Advisee, 2019-2020)",
+    "Ingredients and methodology to develop shape stable and flame retarding phase change composite for thermal management of battery modules (Technology transfer to Simple Energy Private Limited, Bangalore) (Role: PI, 2025)",
+    "Development of novel thermal management system for electric vehicle battery modules using advanced phase change composites, SERB-OVDF India and University of Alberta, Canada (Advisee, 2024-2025)",
+    "Development of novel composite PCM for thermal management of 3X3 battery module, Simple Energy Private Limited, Bangalore (Role: PI, 2023-2024)",
     "Hydrogen storage in fuel cells: computational and experimental study, (PMRF) Scheme, MOE, India (Advisee, 2021-2024)",
     "Thermal performance of novel phase change composite for electric vehicle battery modules, (PMRF) Scheme, MOE, India (Advisee, 2021-2024)",
-    "Development of novel thermal management system for electric vehicle battery modules using advanced phase change composites, SERB-OVDF India and University of Alberta, Canada (Advisee, 2024-2025)"
+    "A novel thermal management system for electric vehicle batteries using phase change composite, CSIR, India (Role: PI, 2020-2023)",
+    "Thermal management of electronic components using innovative phase change material systems proposal awarded with prestigious DST-INSPIRE Fellowship for the doctoral studies, DST, India (Advisee, 2018-2023)",
+    "Unraveling the potential of graphene quantum dots for hydrogen storage in fuel cells, DST, India (Role: Co-PI, 2019-2022)",
+    "Development of light weight heat sink integrated with phase change material (PCM) for cooling applications, DST, India (Role: PI, 2018-2021)",
+    "Heat Transfer analysis of melting and solidification of phase change material for concentrated solar power plants, SERB-OVDF, India and Purdue University, USA (Advisee, 2019-2020)",
+    "Research and education partnership for development of innovative flow-boiling and thermal-systems-enabling critically needed science and technology developments for waste heat removal and recovery with emphasis on datacenters and power-plants, VAJRA Faculty Scheme, SERB, India (Role: Collaborator, 2018-2019)",
+    "Numerical investigation of flow and heat transfer characteristics of three-dimensional impinging jet/jets on an isothermal hot surface (Advisee: Dr. P. M. Prabhu), NPDF-SERB-DST, India (2017-2019)",
+    "Quenching of hot Stationery/Moving hot surface, Council of Scientific Research Investigation, CSIR, India (Role: PI, 2014-2017)",
+    "Choked flow of initially sub-cooled water through steam generator tubes, IUSSTF, New Delhi, India (Role: PI, 2011-2012)",
+    "Development of novel shape stabilized and flame redundant phase change composite for thermal management of battery modules, Simple Energy Private Limited, Bangalore (Role: PI)"
   ],
   "patents": [
     "A heat Sink, Application No. 20262112497, Date: October 19, 2026",
-    "A method and apparatus for transferring heat from stationary/moving surfaces using impingement jet (Application No: 201721017344) [Granted]",
     "A phase change composite and process for preparation thereof (Application No: 202521024071) [Granted] [Co-applicant: Simpleenergy Private Limited, Bengaluru] [Technology Transferred]",
+    "Method for synthesizing reduced graphene oxide aerogels (Indian patent application No: 202321016125, Filing Date: March 10, 2023)",
     "A modular reactor chamber for measurement of hydrogen gas adsorption capacity of the nano structures and method thereof (Application No: 202221069960) [Granted]",
     "A method for estimating the gas adsorption capacity of a solid adsorbent (Indian patent application No: 202221024912, Published on: October 06, 2022, Filing Date: April 28, 2022)",
-    "Method for synthesizing reduced graphene oxide aerogels (Indian patent application No: 202321016125, Filing Date: March 10, 2023)"
+    "A method and apparatus for transferring heat from stationary/moving surfaces using impingement jet (Application No: 201721017344) [Granted]"
   ],
   "activities": [
-    "Head, Department of Mechanical Engineering, IIT Indore, 2020-2023",
-    "Coordinator, GIAN, IIT Indore, 2020-2022",
-    "Chairman, JEE (Advanced), IIT Indore, 2013-2015",
     "Member, Senate, IIT Indore, 2020-till date",
     "Member, DFAC, Mechanical Engineering, 2023-till date",
-    "Expert Member, ANRF-NPDF evaluation committee (Engineering Sciences), 2025",
     "Expert Committee Member for Engineering Sciences (Mechanical Engineering) for the ANRF-PMECRG scheme, 2025-till date",
+    "Expert Member, ANRF-NPDF evaluation committee (Engineering Sciences), 2025",
+    "Head, Department of Mechanical Engineering, IIT Indore, 2020-2023",
     "Expert Member, screening proposals for DST call on Advanced Material and Energy Storage Technology (AMEST) Program, 2023",
+    "Coordinator, GIAN, IIT Indore, 2020-2022",
     "Expert Member, screening of new proposals received under State University Research Excellence (SERB-SURE) scheme, 2022",
     "Expert Member, screening and evaluation of progress of proposals under SERB-SRG (Mechanical Engineering) scheme, 2022",
     "Expert Panel Member, screening proposals for DST call on National Innovation Challenge Award (NICA), 2021",
     "Expert Member, screening of proposal under DST call on Integrated Clean Energy Material Acceleration Platform (IC-MAP), 2020-2021",
     "Member, Board of studies, Symbiosis University of Applied Sciences, Indore, 2018",
     "Selection Committee member for PhD admissions, RRCAT (DAE), Indore, 2016",
+    "Chairman, JEE (Advanced), IIT Indore, 2013-2015",
     "Member, American Society of Mechanical Engineering (ASME); Life Member, Indian Society for Heat and Mass transfer (ISHMT)",
     "Reviewer of various international Journals: International Journal of Heat and Mass Transfer, International Communication in Heat Transfer, Nuclear Engineering and Design, Int. Journal of Thermal Sciences, Applied Thermal Engineering, Experimental Thermal and Fluid Sciences, Ocean Engineering, Journal of Wind Engineering and Industrial Aerodynamics, Journal of King Saud University, Comptes Rendus Mecanique, Heat and Mass Transfer, Sadhana-Academy Proceedings of Engineering Sciences, Experimental Heat Transfer, International Journal of Green Energy, International Journal of Ambient Energy, Chemical Engineering Communications, Heat Transfer Engineering, Thermal Science, Defense Science Journal, Journal of Renewable and Sustainable Energy"
   ],
@@ -146,8 +146,8 @@ export const profileData = {
       "Sri Varsha Dodda, 2026, B.Tech"
     ],
     "Post Doctoral (completed)": [
-      "Dr. P. Maheandera Prabu, SERB National Post-Doctoral Fellow (September 2017-September 2019)",
-      "Dr. Vivek Saxena, Translational Research Fellow (December 2025-April 2026)"
+      "Dr. Vivek Saxena, Translational Research Fellow (December 2025-April 2026)",
+      "Dr. P. Maheandera Prabu, SERB National Post-Doctoral Fellow (September 2017-September 2019)"
     ],
     "PhD (submitted/completed)": [
       "Vivek Saxsena, 2025, (Thesis Title: Thermal Management of Battery Modules using Phase Change Composite and Liquid Cooled Plates), Current Position: Technology Translational Research Fellow, DRISHTI CPS Foundation, IIT Indore.",
@@ -175,10 +175,10 @@ export const profileData = {
       "Chandranan Kumar, 2009, (Thesis Title: Counter current flow phenomena and pressure drop calculations in annular geometry)"
     ],
     "BTech Projects (Completed)": [
-      "Atulya Kumar and Anshul Singh Jaiswal, Thermal management of Li-ion Batteries using Phase Change Materials, 2025",
       "Mayank Kumar and Anubhav Kumar, Heat transfer characteristics of sweeping synthetic jets, 2026",
       "Tushar Saxsena, Machine learning-based estimation of thermophysical properties of phase change composites, 2026",
       "Sri Varsha Dodda, Building Simulation-Based Thermo-Cardiovascular Assessment of Electric Fan Thresholds, 2026 (With Dr. Ankush K. Jaiswal, Assistant Professor IIT Hyderabad)",
+      "Atulya Kumar and Anshul Singh Jaiswal, Thermal management of Li-ion Batteries using Phase Change Materials, 2025",
       "Prasanna Mangaldas Kante and Sandeep Singhania, Design of synthetic jets for cooling applications, 2024",
       "Sumit Jangir and Anurag Srivastava, Design and development of twin fluidic oscillator for cooling applications, 2024",
       "Amarnath K and Lakshya Vedik, Design and Development of Fluidic Oscillator for cooling applications, 2023",
@@ -203,7 +203,7 @@ export const profileData = {
       "Krati Garg and Srikananth Srinivasan, Analysis of heat transfer by impinging jets, 2014 (Nominated for consideration for best BTP in the Institute category)",
       "Satish Chandra and Palash Gupta, Effect of nozzle inclination on heat transfer during liquid jet impingement, 2013",
       "Kapilan Baskar, Samanth Kumar and Saran Sreyes, Augmentation of heat transfer performance in an automobile radiator using nanofluid, 2013"
-    ],
+    ]
   },
   "publications": {
     "Book Chapters": [
@@ -226,6 +226,8 @@ export const profileData = {
       "Kushwaha H. M., Sahu S. K., Analysis of heat transfer in the slip flow region between parallel plates, In: A. K. Saha , D. Das, R. Srivastava, P. K. Panigrahi, K. Muralidhar (Eds.), Fluid Mechanics and Fluid Power-Contemporary Research, Springer, 2016"
     ],
     "International Journals": [
+      "J Joshi and S K Sahu, Effect of Single and Multiple Protrusions on Thermal Performance of Slot Jet Impingement with Curved Surface, Applied Thermal Engineering, 230, Part B, 120757, 2023",
+      "Kumar A, Kothari R, Sahu S K, Kundalwal S I, Selection of phase-change material for thermal management of electronic devices using multi-attribute decision making technique, International Journal of Energy Research, 45(2), 2023-2042, 2020",
       "Vivek Saxena, S K. Sahu, S I. Kundalwal, P. Amy Tsai, Optimizing battery thermal management with phase change materials: Influence of thickness, ambient conditions, and material selection, J. Energy Storage, 132 (A), 117657, 2025",
       "Vivek Saxena, S K. Sahu, S I. Kundalwal, P. Amy Tsai, Enhanced thermal management system for Li-ion batteries using phase change material and liquid cooling under realistic driving cycles, Energy, 318, 134759, 2025",
       "Pawan Sharma, D Mirikar, S K Sahu, H Yadav, The effect of Strouhal number on the thermo-fluid performance of synthetic jet impingement with different waveforms, International Journal of Fluid Flow, 115, 109864, 2025",
@@ -244,7 +246,6 @@ export const profileData = {
       "N Luhadiya, V Choyal, S I Kundalwal, SK Sahu, Investigation of unified impact of Ti adatom and N doping on hydrogen gas adsorption capabilities of defected graphene sheets, Journal of Molecular Graphics and Modelling, 119, 108399, 2023",
       "P Sharma, S K Sahu, H Yadav, The flow and heat transfer behavior of synthetic jets with star shaped orifice of different lobes, International Journal of Thermal Sciences, 193, 108523, 2023",
       "P P Dutta, V Saxena, A Kumar, S K Sahu, Investigation of finned heat sinks with PEG-6000/EG and PEG-6000/MWCNT composite phase change material for thermal management application, Journal of Energy Storage, 70, 108057, 2023",
-      "J Joshi and S K Sahu, Effect of Single and Multiple Protrusions on Thermal Performance of Slot Jet Impingement with Curved Surface, Applied Thermal Engineering, 230, Part B, 120757, 2023",
       "P K Singh, J Joshi and S K Sahu, Heat transfer characteristics of the flat plate integrated with metal foam of varying thickness using an unconfined circular air-jet impingement, Thermal Science and Engineering Progress, 41, 101810, 2023",
       "P K. Singh, A K. Shah, S N Tripathi, H Yadav, P K Upadhyay, S K Sahu, Numerical Investigation of the Flow and Thermal Behavior of Impinging Single and Multi-orifice Synthetic Jets with Different Waveforms, Numerical Heat Transfer, Part A: Applications, 83:6, 573-593, 2022",
       "A Sharma, R Kothari, S K Sahu, Effect of fin location on constrained melting heat transfer of phase change material in a spherical capsule: A numerical study, Journal of Energy Storage, 52-part C: 104922, 2022",
@@ -267,7 +268,6 @@ export const profileData = {
       "Kothari R, Sahu S K, Kundalwal S I, Investigation on thermal characteristics of nano enhanced phase change material based finned and unfinned heat sinks for thermal management system, Chemical Engineering Processing and Process Intensification, 162, 108328, 2021",
       "N Luhadiya, Kundalwal SI, Sahu SK, Investigation of hydrogen adsorption behavior of graphene under varied conditions using a novel energy-centered method, Carbon Letters, 31, 655–666, 2021",
       "Kothari R., Sahu S K., Kundalwal S I, Mahalkar P, Thermal performance of phase change material–based heat sink for passive cooling of electronic components: An experimental study, International Journal of Energy Research, 45(4), 5939-5963, 2020",
-      "Kumar A, Kothari R, Sahu S K, Kundalwal S I, Selection of phase-change material for thermal management of electronic devices using multi-attribute decision making technique, International Journal of Energy Research, 45(2), 2023-2042, 2020",
       "Singh P K., Sahu S K, Upadhyay P K, Experimental investigation of the thermal behavior of a single cavity and multiple-orifice synthetic jet impingement driven by electromagnetic actuator for electronics cooling, Experimental Heat Transfer, 35(2), 132-158, 2020",
       "Singh P K, Sahu, S K, Upadhyay P K, Jain A K, Experimental investigation on thermal characteristics of hot surface by synthetic jet impingement, Applied Thermal Engineering, 165:114596, 2020",
       "Nirgude, V V, Sahu, S K, Heat transfer enhancement in nucleate pool boiling using laser processed surfaces: Effect of laser wavelength and power variation, Thermochimica Acta, 694:178788, 2020",
@@ -328,6 +328,12 @@ export const profileData = {
       "Sahu S K, Das P K, Bhattacharyya S, Rewetting analysis of hot vertical surfaces with precursory cooling by the Heat Balance Integral Method, ASME-Journal of Heat Transfer, 130, 024504-(1-5), 2008"
     ],
     "International Conferences": [
+      "Kothari R., Rvenkar S.T., Sahu S. K., Kundalwal S. I. A comparative study of constrained and unconstrained melting inside a sphere, In Proc. of the 28th International Conference on Nuclear Engineering collocated with the ASME 2020 Power Conference (Best presentation award in Asia region), 2020",
+      "Kothari R., Rvenkar S.T., Sahu S. K., Kundalwal S. I., A comparative study of constrained and unconstrained melting inside a sphere, Proceedings of the 2020 28th Conference on Nuclear Engineering Joint with the ASME 2020 Power Conference (ICONE28-POWER2020-6524), Anaheim, California, USA, August 2-6, 2020. (Winner of Qualified Student Award by ASME and Best Presentation Award in Asia Region)",
+      "Mayank Tripathi, Pawan Sharma, H C Chourasia, S K Sahu, Response surface Optimisation using Experimental analysis on heat transport and fluid flow of a synthetic jet impinging on a triangular protruded surface, Proceedings of the 13th International and 53rd National Conference on Fluid Mechanics and Fluid Power (FMFP 2026), NIT Rourkela, 2026",
+      "H C Chourasia, Vivek Saxena, Mayank Tripathi, S K Sahu, Performance Enhancement of n-Eicosane using MWCNT for Thermal Management of Li-ion Batteries, Proceedings of the 13th International and 53rd National Conference on Fluid Mechanics and Fluid Power (FMFP 2026), NIT Rourkela, 2026",
+      "G Sai Goutham, H C Chourasia, Vinayak Barewar, S K Sahu, Review on Abuse Conditions and Gas Sensing Technologies in Lithium-Ion Batteries, Proceedings of the 13th International and 53rd National Conference on Fluid Mechanics and Fluid Power (FMFP 2026), NIT Rourkela, 2026",
+      "Mayank Tripathi, Pawan Sharma, H C Chourasia, S K Sahu, Numerical analysis on heat transport and fluid flow of a synthetic jet impinging on a triangular protruded surface, Proceedings of the 13th International and 53rd National Conference on Fluid Mechanics and Fluid Power (FMFP 2026), NIT Rourkela, 2026",
       "Effect of Amplitude Variation and Wave Patterns on the Thermal Behavior of Synthetic Jets, P Singh, Anuj Kumar, P K Upadhyay, S K Sahu, Proceedings of the 28th National and 6th International ISHMT-ASTFE Heat and Mass Transfer Conference, IIT Jodhpur, Jodhpur, India, December 11-13, 2025",
       "Effect of Waveform on the Flow Behavior of Synthetic Jets, Priyanka Sinha, Mayank Tripathi, S K Sahu, Kartik Gupta, H C. Chaurasia, Proceedings of the 28th National and 6th International ISHMT-ASTFE Heat and Mass Transfer Conference, IIT Jodhpur, Jodhpur, India, December 11-13, 2025",
       "Experimental Investigation of Cooling Performance of Phase Change Materials with 18650 Lithium-ion Battery, H C Chourasia, Vivek Saxena, Kirtan Mistry, Aditya Bansal, Priyanka Sinha, S K Sahu, Proceedings of the 28th National and 6th International ISHMT-ASTFE Heat and Mass Transfer Conference, IIT Jodhpur, Jodhpur, India, December 11-13, 2025",
@@ -364,12 +370,10 @@ export const profileData = {
       "Vivek Saxena, Rohit Kothari, Anuj Kumar, Santosh K. Sahu, Shailesh I. Kundalwal, Theoretical Modeling for the Effective Thermal Conductivity of Open-Cell Infiltrated Metal Foams, Proceedings of 15th International Conference on Heat Transfer, Fluid Mechanics and thermodynamics (ATE-HEFAT), 2021",
       "A Kumar, R Kothari, SK Sahu, SI Kundalwal, A Sharma, Investigation of Phase Change Material Integrated with High Thermal Conductive Carbon Foam Inside Heat Sinks for Thermal Management of Electronic Components, Proceedings of ASME 2021 Power Conference, 2021",
       "A Sharma, R Kothari, A Kumar, SK Sahu, Effect of Fin Orientation on PCM Melting in a Spherical Enclosure for Latent Heat Storage, Proceedings of ASME 2021 Power Conference, 2021",
-      "Kothari R., Rvenkar S.T., Sahu S. K., Kundalwal S. I. A comparative study of constrained and unconstrained melting inside a sphere, In Proc. of the 28th International Conference on Nuclear Engineering collocated with the ASME 2020 Power Conference (Best presentation award in Asia region), 2020",
       "Singh P. K., Shah A., Tripathi S. N., Sahu S. K., Upadhyay P. K., A Numerical investigation on the flow and thermal behaviour of a single cavity multiple orifice synthetic jet, Proceedings of the 8th International and 47th National Conference on Fluid Mechanics and Fluid Power (FMFP 2020), IIT Guwahati, India, December 09-11, 2020",
       "Kumar A., Kothari R., Singh P. K., Vaidya R., Sahu S. K., Kundalwal S. I., Thermal performance enhancement of PCM based cross plate finned heat sink for electronic cooling, Proceedings of the 8th International and 47th National Conference on Fluid Mechanics and Fluid Power (FMFP 2020), IIT Guwahati, India, December 09-11, 2020",
       "Joshi J., Singh P. K., Sahu S. K., Experimental investigation of elliptical nozzle on the concave surface with a various aspect ratio, Proceedings of the 8th International and 47th National Conference on Fluid Mechanics and Fluid Power (FMFP-2020), IIT Guwahati, India, December 09-11, 2020",
       "Sutradhar J., Kothari R., Kumar A., Sahu S. K., Study of solidification process of PCM with shrinkage void effect in an annulus, Proceedings of the 8th International and 47th National Conference on Fluid Mechanics and Fluid Power (FMFP-2020), IIT Guwahati, India, December 09-11, 2020",
-      "Kothari R., Rvenkar S.T., Sahu S. K., Kundalwal S. I., A comparative study of constrained and unconstrained melting inside a sphere, Proceedings of the 2020 28th Conference on Nuclear Engineering Joint with the ASME 2020 Power Conference (ICONE28-POWER2020-6524), Anaheim, California, USA, August 2-6, 2020. (Winner of Qualified Student Award by ASME and Best Presentation Award in Asia Region)",
       "Singh P. K., Kothari R., Sahu S. K., Upadhyay P. K., Singh S., Experimental and numerical investigation of thermal performance of synthetic jet impingement, proceedings of the 2020 28th Conference on Nuclear Engineering joint with the ASME 2020 Power Conference (ICONE28-POWER2020-6524), Anaheim, California, USA, August 2-6, 2020",
       "Singh P. K., Kumar A., Shah A., Kishor A., Sahu S. K., Upadhyay P. K., Singh S., Flow and heat transfer analysis of an axisymmetric impinging synthetic jet for electronic cooling, Proceedings of the International Conference on Innovations in Thermo-Fluid Engineering and Sciences [ICITFES - 2020] NIT Rourkela, India, February 10-12, 2020",
       "Kumar A., Kothari R., Singh P. K., Paulraj M. P., Sahu S.K., Kundalwal S. I., Numerical simulation of PCM based heat sink with plate fins for thermal management of electronic components, Proceedings of the International Conference on Innovations in Thermo- Fluid Engineering and Sciences [ICITFES - 2020] NIT Rourkela, India, February 10-12, 2020",
@@ -434,11 +438,7 @@ export const profileData = {
       "Sahu S. K., Das P. K., Bhattacharyya S., Rewetting analysis of hot solids with internal heat source, Proceedings of the 8th ISHMT-ASME, Heat & Mass Transfer Conference (ISHMT-ASME), JNTU, Hyderabad, India, 2008",
       "Sahu S. K., Das P. K., Bhattacharyya S., Rewetting analysis of hot surfaces by the Heat Balance Integral Method, Proceedings of the 3rd BSME-ASME International Conference on Thermal Engineering (BSME-ASME), Dhaka, Bangladesh, December 2006",
       "Sahu S. K., Das P. K., Bhattacharyya S., Rewetting analysis of a thin vertical tube by the Heat Balance Integral Method, Proceedings of the International Conference on Computational Fluid Dynamics, Acoustics, Heat Transfer and Electromagnetics, Andhra University, Visakhapatnam, India, July 2006",
-      "Sahu S. K., Das P. K., Bhattacharyya S., Experimental Study to Investigate Quenching of a Vertical Thin Tube, Proceedings of the 18th National & 7th ISHMT-ASME Heat and Mass Transfer Conference (ISHMT-ASME), IIT Guwahati, India, January 2006",
-      "Mayank Tripathi, Pawan Sharma, H C Chourasia, S K Sahu, Response surface Optimisation using Experimental analysis on heat transport and fluid flow of a synthetic jet impinging on a triangular protruded surface, Proceedings of the 13th International and 53rd National Conference on Fluid Mechanics and Fluid Power (FMFP 2026), NIT Rourkela, 2026",
-      "H C Chourasia, Vivek Saxena, Mayank Tripathi, S K Sahu, Performance Enhancement of n-Eicosane using MWCNT for Thermal Management of Li-ion Batteries, Proceedings of the 13th International and 53rd National Conference on Fluid Mechanics and Fluid Power (FMFP 2026), NIT Rourkela, 2026",
-      "G Sai Goutham, H C Chourasia, Vinayak Barewar, S K Sahu, Review on Abuse Conditions and Gas Sensing Technologies in Lithium-Ion Batteries, Proceedings of the 13th International and 53rd National Conference on Fluid Mechanics and Fluid Power (FMFP 2026), NIT Rourkela, 2026",
-      "Mayank Tripathi, Pawan Sharma, H C Chourasia, S K Sahu, Numerical analysis on heat transport and fluid flow of a synthetic jet impinging on a triangular protruded surface, Proceedings of the 13th International and 53rd National Conference on Fluid Mechanics and Fluid Power (FMFP 2026), NIT Rourkela, 2026"
+      "Sahu S. K., Das P. K., Bhattacharyya S., Experimental Study to Investigate Quenching of a Vertical Thin Tube, Proceedings of the 18th National & 7th ISHMT-ASME Heat and Mass Transfer Conference (ISHMT-ASME), IIT Guwahati, India, January 2006"
     ],
     "National Conferences": [
       "Chandel S. S., Verma A., Paulraj M. P., Sahu S. K., Nusselt number and friction factor characteristics of circular wavy transverse rib artificially roughened solar air heater, Proceedings of National Conference on Recent Advances in Fuel Cells and Solar Energy (N-CRFS), May 11-12, 2019, NIT Puducherry, Puducherry, India",
