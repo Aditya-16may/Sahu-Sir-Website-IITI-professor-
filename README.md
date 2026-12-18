@@ -1,21 +1,16 @@
-# Academic Profile Website
+# React + Vite
 
-This repository contains the source code for the official academic profile and portfolio website of **Dr. S. K. Sahu**, hosted at [sksahu.profiles.iiti.ac.in](https://sksahu.profiles.iiti.ac.in/). 
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-The platform is designed to present a comprehensive view of academic achievements, ongoing research, teaching activities, and institutional contributions in a modern, accessible format.
+Currently, two official plugins are available:
 
-## 🚀 Technologies Used
-* **Frontend Framework:** React.js
-* **Styling & UI:** Clean, responsive CSS with a focus on academic professionalism.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## 🎓 Core Sections Included
-* **About/Biography:** Brief overview of academic journey, research philosophy, and core focus areas.
-* **Research & Publications:** A structured directory of journal articles, conference papers, and patents.
-* **Teaching & Courses:** Details of current and past courses taught at the institute, along with relevant resources.
-* **Students/Lab Group:** Highlights of guided PhD, Master's, and undergraduate research projects.
-* **Contact & Openings:** Direct contact channels and details for prospective research scholars or collaborators.
+## React Compiler
 
-## 📦 Getting Started
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-### Prerequisites
-Ensure you have [Node.js](https://nodejs.org/) (v16+ recommended) and npm installed.
+## Expanding the ESLint configuration
+
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
