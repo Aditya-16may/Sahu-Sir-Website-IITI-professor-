@@ -28,12 +28,12 @@ const IconCourses = () => (
 const menuItems = [
   { id: 'intro', label: 'Home / Intro', icon: IconHome },
   { id: 'research', label: 'Research Areas', icon: IconFlask },
-  { id: 'experience', label: 'Education & Exp.', icon: IconTimeline },
+  { id: 'experience', label: 'Experience', icon: IconTimeline },
   { id: 'publications', label: 'Publications', icon: IconBook },
-  { id: 'students', label: 'Research Group', icon: IconUsers },
-  { id: 'funding', label: 'External Funding', icon: IconDollar },
+  { id: 'students', label: 'Research', icon: IconUsers },
+  { id: 'funding', label: 'Projects', icon: IconDollar },
   { id: 'courses', label: 'Courses & Openings', icon: IconCourses },
-  { id: 'activities', label: 'Honors & Activities', icon: IconTrophy }
+  { id: 'activities', label: 'Fellowships and Awards', icon: IconTrophy }
 ];
 
 export default function Sidebar({ activeTab, setActiveTab, theme, toggleTheme, mobileOpen, setMobileOpen }) {
