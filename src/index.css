@@ -354,6 +354,19 @@ h1 {
   grid-area: continuation;
 }
 
+.about-details,
+.about-continuation {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+}
+
+.about-details p,
+.about-continuation p {
+  text-align: justify;
+  text-justify: inter-word;
+}
+
 .about-continuation p {
   margin-top: 0;
 }
