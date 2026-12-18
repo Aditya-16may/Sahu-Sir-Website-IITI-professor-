@@ -85,6 +85,18 @@ export default function StudentsList({ studentsData }) {
       });
     }
 
+    if (studentsData['Past students']) {
+      studentsData['Past students'].forEach(item => {
+        list.push(parseStudent(item, 'past', false));
+      });
+    }
+
+    if (studentsData['BTech Projects (2026)']) {
+      studentsData['BTech Projects (2026)'].forEach(item => {
+        list.push(parseStudent(item, 'btech', false));
+      });
+    }
+
     if (studentsData['BTech Projects (Completed)']) {
       studentsData['BTech Projects (Completed)'].forEach(item => {
         list.push(parseStudent(item, 'btech', false));
@@ -113,7 +125,7 @@ export default function StudentsList({ studentsData }) {
   return (
     <div className="page-section">
       <div className="section-header">
-        <h2 className="section-title">Research Group</h2>
+        <h2 className="section-title">Research</h2>
       </div>
 
       <div className="type-filter-group" style={{ marginBottom: '1.2rem' }}>
