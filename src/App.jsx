@@ -11,6 +11,12 @@ const studentGroups = [
   ["Post Doctoral (completed)", "Postdoctoral fellows", "Completed"],
 ];
 
+function getRecordYear(record) {
+  if (/continuing|till date|present/i.test(record)) return 9999;
+  const years = (String(record).match(/(?:19|20)\\d{2}/g) || []).map(Number);
+  return years.length ? Math.max(...years) : -1;
+}
+
 function DetailDialog({ title, subtitle, items, open, onClose }) {
   const [query, setQuery] = useState("");
   useEffect(() => {
@@ -89,11 +95,12 @@ function RecordButton({ label, count, description, onClick }) {
 
 export default function App() {
   const [dialog, setDialog] = useState(null);
-  const journals = profileData.publications["International Journals"] || [];
+  const journals = [...(profileData.publications["International Journals"] || [])]
+    .sort((a, b) => getRecordYear(b) - getRecordYear(a));
   const conferences = [
     ...(profileData.publications["International Conferences"] || []),
     ...(profileData.publications["National Conferences"] || []),
-  ];
+  ].sort((a, b) => getRecordYear(b) - getRecordYear(a));
   const dialogData = useMemo(
     () =>
       dialog && {
