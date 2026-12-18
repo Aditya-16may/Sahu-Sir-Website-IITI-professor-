@@ -55,7 +55,7 @@ export default function Timeline({ educationData, experienceData }) {
   return (
     <div className="page-section">
       <div className="section-header">
-        <h2 className="section-title">Education & Experience</h2>
+        <h2 className="section-title">Experience</h2>
       </div>
 
       <div className="grid-2col">
@@ -82,7 +82,7 @@ export default function Timeline({ educationData, experienceData }) {
         <div className="panel-card">
           <h3 className="card-title" style={{ fontSize: '1.4rem', marginBottom: '1.5rem', display: 'flex', alignItems: 'center', gap: '0.6rem', color: 'var(--accent-secondary)' }}>
             <svg style={{ width: 24, height: 24, fill: 'currentColor' }} viewBox="0 0 24 24"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zM5.49 12L3 10.64v3.52L5.49 12zm3.13 1.71L12 15.4l3.38-1.69v2.24L12 17.6l-3.38-1.65v-2.24zm8.89-1.71l2.49-1.36v3.52L17.51 12z" /></svg>
-            Academic Qualifications
+            Education
           </h3>
 
           <div className="timeline-container">
