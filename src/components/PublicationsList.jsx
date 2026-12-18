@@ -119,7 +119,7 @@ export default function PublicationsList({ publicationsData, patentsData }) {
   return (
     <div className="page-section">
       <div className="section-header">
-        <h2 className="section-title">Research Publications</h2>
+        <h2 className="section-title">Publication</h2>
       </div>
 
       <div className="search-filter-bar">
