@@ -7,7 +7,8 @@ export const profileData = {
     "address": "Khandwa Road, Simrol, Indore, Madhya Pradesh, India, 453552",
     "email": "sksahu@iiti.ac.in",
     "bio": [
-      "Dr. Sahu is a Professor of the Department of Mechanical Engineering at Indian Institute of Technology (IIT) Indore. He received his PhD from Indian Institute of Technology Kharagpur (2009) and joined IIT Indore in 2009 as an Assistant Professor; since then, he has been serving at IIT Indore, currently as a Professor. Prior to this, he served as an Assistant Professor in the Department of Mechanical Engineering at National Institute of Technology (NIT) Rourkela. At IIT Indore, he served as the Head of the Department of Mechanical Engineering (2020-2023), Coordinator GIAN (2020-2022), Chairman JEE-Advanced (2013-2015). He has been a visiting scholar at the Purdue University, USA (2011), visiting researcher at the Purdue University, USA (2019) and visiting researcher at the University of Alberta, Canada (2024). He received the prestigious IUSSTF Research Fellowship by Indo-US Science and Technology Forum, New Delhi for Engineering Sciences in 2011 and best technology award in 2024 by IIT Indore. Currently, he is a life member of Indian Society for Heat and Mass Transfer (ISHMT) and National Fellow of Institute of Engineers India (FIE).",
+      "Dr. Sahu is a Professor of the Department of Mechanical Engineering at Indian Institute of Technology (IIT) Indore. He received his PhD from Indian Institute of Technology Kharagpur (2009) and joined IIT Indore in 2009 as an Assistant Professor; since then, he has been serving at IIT Indore, currently as a Professor. Prior to this, he served as an Assistant Professor in the Department of Mechanical Engineering at National Institute of Technology (NIT) Rourkela. At IIT Indore, he served as the Head of the Department of Mechanical Engineering (2020-2023), Coordinator GIAN (2020-2022), Chairman JEE-Advanced (2013-2015)..",
+      "He has been a visiting scholar at the Purdue University, USA (2011), visiting researcher at the Purdue University, USA (2019) and visiting researcher at the University of Alberta, Canada (2024). He received the prestigious IUSSTF Research Fellowship by Indo-US Science and Technology Forum, New Delhi for Engineering Sciences in 2011 and best technology award in 2024 by IIT Indore. Currently, he is a life member of Indian Society for Heat and Mass Transfer (ISHMT) and National Fellow of Institute of Engineers India (FIE).",
       "Dr. Sahu’s research group is actively engaged in the development of cutting-edge research to cater to the cooling needs of next generation of high-performance thermal systems. His research group works on various areas including rewetting of hot surfaces, quenching of hot stationary and moving surfaces, heat transfer enhancement with nanofluids, heat transfer behavior of gaseous flows in micro devices, pool boiling heat transfer, impinging jets, synthetic jets, heat exchanging equipment, phase change composites, phase change materials, thermal management of electronic devices and electric vehicle battery modules. Based on his research work, Dr. Sahu has authored 225+ articles including 100+ international journals, 17 book chapters, 05 patents and licensed one technology to Industry; the work has been conducted by 17+ PhD and 5+PG students along with two Postdoctoral Fellows."
     ],
     "recentEvents": [
@@ -82,8 +83,7 @@ export const profileData = {
     "ME-350: Heat Transfer (at NIT Rourkela)",
     "ME-451: Power Plant Engineering (at NIT Rourkela)",
     "ME654: Advanced Thermodynamics (at NIT Rourkela)",
-    "ME-353: IC Engine and Automobile Engineering (at NIT Rourkela)",
-    "Short term course: Measurement Techniques in Thermal Engineering: Recent Advances, IIT Indore, May 30-31, 2014"
+    "ME-353: IC Engine and Automobile Engineering (at NIT Rourkela)"
   ],
   "internship": [
     "We have vacancies for motivated PG/UG candidates to join the Fluid Mechanics and Machinery Lab at IIT Indore for working on long-term research projects (Minimum internship period is 3 months)."
@@ -98,7 +98,7 @@ export const profileData = {
     "Development of novel shape stabilized and flame redundant phase change composite for thermal management of battery modules, Simple Energy Private Limited, Bangalore (Role: PI)",
     "Development of novel composite PCM for thermal management of 3X3 battery module, Simple Energy Private Limited, Bangalore (Role: PI, 2023-2024)",
     "Ingredients and methodology to develop shape stable and flame retarding phase change composite for thermal management of battery modules (Technology transfer to Simple Energy Private Limited, Bangalore) (Role: PI, 2025)",
-    "HVAC analysis of CFD analysis of LG air conditioner based on the given test conditions under LG Global CFD Cluster Program, Pusan National University and LG Electronics, South Korea (Role: PI, 2024-2026)",
+    "HVAC analysis of CFD analysis of LG air conditioner based on the given test conditions under LG Global CFD Cluster Program, Pusan National University and LG Electronics, South Korea (Role: PI, 2024–2027)",
     "Numerical investigation of flow and heat transfer characteristics of three-dimensional impinging jet/jets on an isothermal hot surface (Advisee: Dr. P. M. Prabhu), NPDF-SERB-DST, India (2017-2019)",
     "Thermal management of electronic components using innovative phase change material systems proposal awarded with prestigious DST-INSPIRE Fellowship for the doctoral studies, DST, India (Advisee, 2018-2023)",
     "Heat Transfer analysis of melting and solidification of phase change material for concentrated solar power plants, SERB-OVDF, India and Purdue University, USA (Advisee, 2019-2020)",
@@ -107,6 +107,7 @@ export const profileData = {
     "Development of novel thermal management system for electric vehicle battery modules using advanced phase change composites, SERB-OVDF India and University of Alberta, Canada (Advisee, 2024-2025)"
   ],
   "patents": [
+    "A heat Sink, Application No. 20262112497, Date: October 19, 2026",
     "A method and apparatus for transferring heat from stationary/moving surfaces using impingement jet (Application No: 201721017344) [Granted]",
     "A phase change composite and process for preparation thereof (Application No: 202521024071) [Granted] [Co-applicant: Simpleenergy Private Limited, Bengaluru] [Technology Transferred]",
     "A modular reactor chamber for measurement of hydrogen gas adsorption capacity of the nano structures and method thereof (Application No: 202221069960) [Granted]",
@@ -133,12 +134,16 @@ export const profileData = {
   ],
   "students": {
     "PhD - Ongoing": [
-      "Hari Charan Chousia",
-      "Manas Bhatnagar",
-      "Mayank Tripathi"
+      "Hari Charan Chourasia",
+      "Mayank Tripathi",
+      "Vinayak Barewar"
     ],
     "MS - Ongoing": [
-      "Ankit Singh Rajpurohit"
+      "Subhashini Singh, 2026, M.Tech",
+      "Mayank Kumar, 2026, B.Tech",
+      "Anubhav Kumar, 2026, B.Tech",
+      "Tushar Saxena, 2026, B.Tech",
+      "Sri Varsha Dodda, 2026, B.Tech"
     ],
     "Post Doctoral (completed)": [
       "Dr. P. Maheandera Prabu, SERB National Post-Doctoral Fellow (September 2017-September 2019)",
@@ -162,6 +167,7 @@ export const profileData = {
       "Manish Kumar Agrawal, 2014, (Thesis Title: Rewetting of hot surfaces), Current position: Professor, Mahindra University, Hyderabad."
     ],
     "MS-Research/MTech(Completed)": [
+      "Ankit Singh Rajpurohit, 2026, (Thesis Title: Estimation of Heat Generation and Temperature Distribution in Cylindrical Lithium-Ion Cell)",
       "Kartik Gupta, 2025, (Thesis Title: Experimental and Numerical investigation on cooling performance of synthetic jet.)",
       "Pradunmya Pran Dutta, 2023, (Thesis Title: Performance analysis of phase change material-based energy storage system)",
       "Jayant Sutradhar, 2021, (Thesis Title: Thermal performance analysis of phase change material based systems with volumetric expansion and shrinkage)",
@@ -194,6 +200,15 @@ export const profileData = {
       "Krati Garg and Srikananth Srinivasan, Analysis of heat transfer by impinging jets, 2014 (Nominated for consideration for best BTP in the Institute category)",
       "Satish Chandra and Palash Gupta, Effect of nozzle inclination on heat transfer during liquid jet impingement, 2013",
       "Kapilan Baskar, Samanth Kumar and Saran Sreyes, Augmentation of heat transfer performance in an automobile radiator using nanofluid, 2013"
+    ],
+    "Past students": [
+      "Avadhesh Kumar Sharma, 2020 (Thesis Title: Thermal and rewetting behavior of hot stationary and moving surfaces), Current Position: Assistant Professor, National Institute of Technology Puducherry, Puducherry, India.",
+      "Pradeep Kumar Singh, 2024, (Thesis Title: Thermal Characteristics of Flat Plate Integrated With Metal Foam by Impinging Jet), Current Position: Professor, Indian Naval Academy, Ezhimala, Kerala."
+    ],
+    "BTech Projects (2026)": [
+      "Mayank Kumar and Anubhav Kumar, Heat transfer characteristics of sweeping synthetic jets, 2026",
+      "Tushar Saxsena, Machine learning-based estimation of thermophysical properties of phase change composites, 2026",
+      "Sri Varsha Dodda, Building Simulation-Based Thermo-Cardiovascular Assessment of Electric Fan Thresholds, 2026 (With Dr. Ankush K. Jaiswal, Assistant Professor IIT Hyderabad)"
     ]
   },
   "publications": {
@@ -425,7 +440,11 @@ export const profileData = {
       "Sahu S. K., Das P. K., Bhattacharyya S., Rewetting analysis of hot solids with internal heat source, Proceedings of the 8th ISHMT-ASME, Heat & Mass Transfer Conference (ISHMT-ASME), JNTU, Hyderabad, India, 2008",
       "Sahu S. K., Das P. K., Bhattacharyya S., Rewetting analysis of hot surfaces by the Heat Balance Integral Method, Proceedings of the 3rd BSME-ASME International Conference on Thermal Engineering (BSME-ASME), Dhaka, Bangladesh, December 2006",
       "Sahu S. K., Das P. K., Bhattacharyya S., Rewetting analysis of a thin vertical tube by the Heat Balance Integral Method, Proceedings of the International Conference on Computational Fluid Dynamics, Acoustics, Heat Transfer and Electromagnetics, Andhra University, Visakhapatnam, India, July 2006",
-      "Sahu S. K., Das P. K., Bhattacharyya S., Experimental Study to Investigate Quenching of a Vertical Thin Tube, Proceedings of the 18th National & 7th ISHMT-ASME Heat and Mass Transfer Conference (ISHMT-ASME), IIT Guwahati, India, January 2006"
+      "Sahu S. K., Das P. K., Bhattacharyya S., Experimental Study to Investigate Quenching of a Vertical Thin Tube, Proceedings of the 18th National & 7th ISHMT-ASME Heat and Mass Transfer Conference (ISHMT-ASME), IIT Guwahati, India, January 2006",
+      "Mayank Tripathi, Pawan Sharma, H C Chourasia, S K Sahu, Response surface Optimisation using Experimental analysis on heat transport and fluid flow of a synthetic jet impinging on a triangular protruded surface, Proceedings of the 13th International and 53rd National Conference on Fluid Mechanics and Fluid Power (FMFP 2026), NIT Rourkela, 2026",
+      "H C Chourasia, Vivek Saxena, Mayank Tripathi, S K Sahu, Performance Enhancement of n-Eicosane using MWCNT for Thermal Management of Li-ion Batteries, Proceedings of the 13th International and 53rd National Conference on Fluid Mechanics and Fluid Power (FMFP 2026), NIT Rourkela, 2026",
+      "G Sai Goutham, H C Chourasia, Vinayak Barewar, S K Sahu, Review on Abuse Conditions and Gas Sensing Technologies in Lithium-Ion Batteries, Proceedings of the 13th International and 53rd National Conference on Fluid Mechanics and Fluid Power (FMFP 2026), NIT Rourkela, 2026",
+      "Mayank Tripathi, Pawan Sharma, H C Chourasia, S K Sahu, Numerical analysis on heat transport and fluid flow of a synthetic jet impinging on a triangular protruded surface, Proceedings of the 13th International and 53rd National Conference on Fluid Mechanics and Fluid Power (FMFP 2026), NIT Rourkela, 2026"
     ],
     "National Conferences": [
       "Chandel S. S., Verma A., Paulraj M. P., Sahu S. K., Nusselt number and friction factor characteristics of circular wavy transverse rib artificially roughened solar air heater, Proceedings of National Conference on Recent Advances in Fuel Cells and Solar Energy (N-CRFS), May 11-12, 2019, NIT Puducherry, Puducherry, India",
@@ -433,5 +452,9 @@ export const profileData = {
       "Sahu S. K., Agrawal M. K., Application of Various Measurement Techniques to Analyze Rewetting of Hot Surfaces, The Institution of Engineers (India), All India seminar on Computer application in Engineering: Emerging trends and technologies, India, November 22-23, 2013 (Invited expert lecture article)",
       "Sahu S. K., Sharma G. K., Modeling of steam jet pump, Proceedings of the 31st National Conference on Fluid Mechanics and Fluid Power (FMFP2004), Jadavpur University, India, 2004"
     ]
-  }
+  },
+  "shortTermCourses": [
+    "Measurement Techniques in Thermal Engineering: Recent Advances, IIT Indore, May 30-31, 2014",
+    "Fuel Cell Technology and its Engineering Aspects"
+  ]
 };

@@ -831,3 +831,45 @@ h3 {
 .research-card {
   border-radius: 0%;
 }
+
+/* Layout for the Courses and Short-Term Courses sections. */
+.courses-section {
+  max-width: none;
+  width: 100%;
+  background: var(--sand);
+  margin: 0 auto;
+  padding: 90px 32px;
+}
+.course-group + .course-group { margin-top: 58px; }
+.courses-heading {
+  max-width: 1126px;
+  text-align: center;
+  margin: 0 auto 38px;
+}
+.courses-heading h2 { margin: 0; color: var(--navy); }
+.courses-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 64px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.course-item {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+.course-bullet { color: var(--blue); font-size: 1.15rem; flex-shrink: 0; }
+.site-header { gap: 20px; }
+.wordmark { flex-shrink: 0; }
+nav { min-width: 0; overflow-x: auto; }
+nav button { flex-shrink: 0; white-space: nowrap; }
+@media (max-width: 700px) {
+  .courses-section { padding: 64px 24px; }
+  .courses-list { grid-template-columns: 1fr; }
+}
